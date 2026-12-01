@@ -21,6 +21,6 @@ Designing and deploying high-reliability backend services, institutional platfor
 
 ---
 
-More on [Portfolio](https://farit.multiprodo.com/) · [YouTube](https://www.youtube.com/@faritreascodev)
+More on [Portfolio](https://farit.roltov.com/) · [YouTube](https://www.youtube.com/@faritreascodev)
 
 *"Code also reflects a way of thinking."*
